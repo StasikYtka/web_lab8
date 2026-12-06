@@ -92,6 +92,10 @@ p {
     border-radius: 24px;
 }
 
+.aboutme .box p {
+    max-width: 800px;
+}
+
 .aboutme .box h2:first-child {
     margin-top: 0;
 }
