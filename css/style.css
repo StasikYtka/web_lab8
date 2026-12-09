@@ -80,7 +80,7 @@ p {
 
 .aboutme p {
     max-width: 600px;
-    color: #797487;
+    color: #25232a;
     font-size: 18px;
 }
 
@@ -94,6 +94,7 @@ p {
 
 .aboutme .box p {
     max-width: 800px;
+    font-size: 16px;
 }
 
 .aboutme .box h2:first-child {
@@ -117,8 +118,7 @@ p {
 }
 
 .aboutme-text p {
-    color: #797487;
-    font-size: 18px;
+    color: #25232a;
 }
 
 .aboutme-photo {
@@ -232,7 +232,7 @@ p {
     padding: 30px 20px;
     text-align: center;
     background: #eee8fa;
-    color: #797487;
+    color: #25232a;
     font-size: 14px;
 }
 
